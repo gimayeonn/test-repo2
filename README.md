@@ -1,2 +1,2 @@
-# test-reop2
+# test-repo2
 My second repo!
